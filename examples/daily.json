@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "project": "M37",
+  "session": "example",
+  "item": "",
+  "steps": [
+    {
+      "observation": {
+        "id": "0",
+        "session": "example",
+        "page": "world",
+        "at": 1,
+        "fields": {
+          "idle": true
+        },
+        "controls": [
+          "open_footprints"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "open_footprints"
+    },
+    {
+      "observation": {
+        "id": "1",
+        "session": "example",
+        "page": "footprints",
+        "at": 2,
+        "fields": {},
+        "controls": [
+          "daily_tab"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "daily_tab"
+    },
+    {
+      "observation": {
+        "id": "2",
+        "session": "example",
+        "page": "daily",
+        "at": 3,
+        "fields": {
+          "circles": 5,
+          "percent": 62,
+          "reward_display": "200"
+        },
+        "controls": [
+          "open_behavior_status"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "open_behavior_status"
+    },
+    {
+      "observation": {
+        "id": "3",
+        "session": "example",
+        "page": "behaviors",
+        "at": 4,
+        "fields": {
+          "categories": {
+            "生活玩法": "该休息了",
+            "友邻交往": "斗志昂扬",
+            "限定活动": "斗志昂扬",
+            "社交行为": "斗志昂扬",
+            "星球建设": "斗志昂扬"
+          }
+        },
+        "controls": [
+          "achi_tab"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "achi_tab"
+    },
+    {
+      "observation": {
+        "id": "4",
+        "session": "example",
+        "page": "achi",
+        "at": 5,
+        "fields": {
+          "achi_state": "活跃出现中"
+        },
+        "controls": [
+          "close"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "close"
+    },
+    {
+      "observation": {
+        "id": "5",
+        "session": "example",
+        "page": "daily",
+        "at": 6,
+        "fields": {},
+        "controls": [
+          "close"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "close"
+    },
+    {
+      "observation": {
+        "id": "6",
+        "session": "example",
+        "page": "world",
+        "at": 7,
+        "fields": {
+          "idle": true
+        },
+        "controls": [],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": null
+    }
+  ]
+}

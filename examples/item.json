@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "project": "M24",
+  "session": "example",
+  "item": "奇异番茄",
+  "steps": [
+    {
+      "observation": {
+        "id": "0",
+        "session": "example",
+        "page": "world",
+        "at": 1,
+        "fields": {
+          "idle": true
+        },
+        "controls": [
+          "open_bag"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "open_bag"
+    },
+    {
+      "observation": {
+        "id": "1",
+        "session": "example",
+        "page": "bag",
+        "at": 2,
+        "fields": {},
+        "controls": [
+          "item:奇异番茄"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "item:奇异番茄"
+    },
+    {
+      "observation": {
+        "id": "2",
+        "session": "example",
+        "page": "item",
+        "at": 3,
+        "fields": {
+          "name": "奇异番茄",
+          "category": "消耗品",
+          "restore_energy": 35,
+          "operations": [
+            "食用",
+            "摆放装饰",
+            "手持炫耀",
+            "丢在地上"
+          ]
+        },
+        "controls": [
+          "close"
+        ],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": "close"
+    },
+    {
+      "observation": {
+        "id": "3",
+        "session": "example",
+        "page": "world",
+        "at": 4,
+        "fields": {
+          "idle": true
+        },
+        "controls": [],
+        "evidence": "document_annotation",
+        "reference": "docs/06-iPhone生活指南与UI映射.md（依据文档构造的流程，非原图回放）"
+      },
+      "expect_action": null
+    }
+  ]
+}
